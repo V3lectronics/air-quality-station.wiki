@@ -2,9 +2,6 @@
 
 ```mermaid
 flowchart LR
-
-
-
     subgraph Chassis
         direction LR
         J[Public Onshape project] --> K[Onshape 3D model <br> _in progress_] --> L[3D printable chassis] --> M[CNC chassis]
@@ -27,5 +24,4 @@ classDef Future fill:#222222,stroke:#ffffff,color:#ffffff,stroke-width:2px;
 class A,B,J Complete;
 class C,K InProgress;
 class D,E,F,G,H,I,J,K,L,M Future;
-
 ```
