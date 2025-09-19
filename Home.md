@@ -10,7 +10,7 @@ flowchart LR
         style A fill:#222222,stroke:#0aad53,color:#ffffff
         style B fill:#222222,stroke:#0aad53,color:#ffffff
         style C fill:#222222,stroke:#ad7f0a,color:#ffffff
-        style Hardware fill:#1c1c1c,stroke:#0aad53
+        style Hardware stroke:#0aad53
     end
 
     subgraph Chassis
