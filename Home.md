@@ -9,7 +9,10 @@ flowchart LR
 
         style J fill:#222222,stroke:#0aad53,color:#ffffff, stroke-width:2px
         style K fill:#222222,stroke:#ad7f0a,color:#ffffff, stroke-width:2px
+
+        style Chassis fill:#2b2b2b, stroke:#00966b
     end
+
 
     subgraph Hardware
         direction LR
